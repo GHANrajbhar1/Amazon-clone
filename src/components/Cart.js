@@ -1,5 +1,5 @@
 import { useSelector, useDispatch } from 'react-redux';
-import { removeFromCart, clearCart } from '../redux/cartSlice';
+import { removeFromCart } from '../redux/cartSlice';
 import { useNavigate } from 'react-router-dom';
 
 function Cart({ setShowCart }) {
